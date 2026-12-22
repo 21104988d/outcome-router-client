@@ -20,5 +20,6 @@
     "outcome",
     "research",
     "enrichment"
-  ]
+  ],
+  "mcpName": "io.github.21104988d/outcome-router"
 }
