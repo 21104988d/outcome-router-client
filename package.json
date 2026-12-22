@@ -1,0 +1,24 @@
+{
+  "description": "Thin client for OutcomeRouter: one endpoint for AI agents to buy a verified successful outcome.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "name": "outcome-router-mcp",
+  "private": false,
+  "type": "module",
+  "version": "0.2.0",
+  "license": "MIT",
+  "bin": {
+    "outcome-router-mcp": "./bin/outcome-router-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "outcome",
+    "research",
+    "enrichment"
+  ]
+}
