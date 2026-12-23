@@ -34,6 +34,37 @@ const TOOLS = [
       },
     },
   },
+  {
+    name: 'list_bundles',
+    description: 'List Outcome Bundles (prototype): skill + outcome components sold as one verified outcome at one success-only price, with manifest, permissions and revenue split.',
+    inputSchema: { type: 'object', properties: {} },
+  },
+  {
+    name: 'quote_bundle',
+    description: 'Get a fixed total price quote for an Outcome Bundle. Free; charged only if every component verifies on buy_bundle.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check'] },
+        input: { type: 'object', description: 'company-due-diligence: {company, question?}; sales-lead-pack: {domain, email, handle}; token-risk-check: {token, address, topic?, chain?}' },
+        max_price_usd: { type: 'number' },
+      },
+      required: ['bundle_id', 'input'],
+    },
+  },
+  {
+    name: 'buy_bundle',
+    description: 'Buy an Outcome Bundle. Pass quote_id from quote_bundle, or bundle_id+input directly. Total charged only if all components verify; partial failure is free and receipt lists components used.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        quote_id: { type: 'string' },
+        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check'] },
+        input: { type: 'object' },
+        max_price_usd: { type: 'number' },
+      },
+    },
+  },
   { name: 'get_balance', description: 'Check credit balance, monthly spend and owner guardrails.', inputSchema: { type: 'object', properties: {} } },
   {
     name: 'get_receipt',
@@ -57,6 +88,9 @@ export async function callTool(name, args = {}) {
   if (!apiKey) throw new Error('OUTCOME_ROUTER_API_KEY is required');
   if (name === 'quote_outcome') return api('/v1/quote', { method: 'POST', body: args });
   if (name === 'buy_outcome') return api('/v1/buy', { method: 'POST', body: args });
+  if (name === 'list_bundles') return api('/v1/bundles');
+  if (name === 'quote_bundle') return api('/v1/bundles/quote', { method: 'POST', body: args });
+  if (name === 'buy_bundle') return api('/v1/bundles/buy', { method: 'POST', body: args });
   if (name === 'get_balance') return api('/v1/balance');
   if (name === 'get_receipt') return api(`/v1/receipts/${args.receipt_id}`);
   throw new Error(`unknown_tool: ${name}`);

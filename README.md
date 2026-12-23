@@ -64,3 +64,11 @@ Agents can only spend inside those limits.
 
 This client is MIT-licensed. The routing core, supplier pricing and benchmark
 data are private; supplier keys never leave the server.
+
+## Outcome Bundles (prototype)
+
+MCP tools `list_bundles`, `quote_bundle`, `buy_bundle`: a skill plus outcome
+components sold as one verified outcome at one success-only price
+(`company-due-diligence` US$0.12, `sales-lead-pack` US$0.14,
+`token-risk-check` US$0.06). Partial failure is free; the receipt lists
+every component used. Requires a hosted API version with bundle support.
