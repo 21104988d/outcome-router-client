@@ -16,9 +16,20 @@ Agent discovery: [`/llms.txt`](https://outcome-router-production.up.railway.app/
 | Outcome | Price (USD) | Input |
 | --- | ---: | --- |
 | `web_research` | 0.04 | `{question}` |
-| `company_brief` | 0.08 | `{company}` |
-| `contact_enrichment` | 0.15 | `{name, company, domain}` or `{email}` |
 | `deep_research` | 0.50 | `{question}` |
+| `company_brief` | 0.08 | `{company}` |
+| `contact_enrichment` | 0.15 | `{name, company, domain}` |
+| `domain_contacts` | 0.10 | `{domain}` |
+| `email_verify` | 0.02 | `{email}` |
+| `page_extract` | 0.03 | `{url}` |
+| `site_map` | 0.05 | `{url}` |
+| `news_brief` | 0.03 | `{topic}` |
+| `headlines` | 0.02 | `{category}` |
+| `token_snapshot` | 0.02 | `{token}` |
+| `trending_tokens` | 0.02 | `{}` |
+| `new_tokens` | 0.02 | `{}` |
+| `social_profile` | 0.02 | `{handle}` |
+| `wallet_snapshot` | 0.01 | `{address, chain}` |
 
 ## Install (MCP)
 

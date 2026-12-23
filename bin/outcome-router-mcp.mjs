@@ -14,7 +14,7 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        outcome_type: { type: 'string', enum: ['web_research', 'company_brief', 'contact_enrichment', 'deep_research'] },
+        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot"] },
         input: { type: 'object', description: 'web_research: {question}; company_brief: {company}; contact_enrichment: {name, company, domain} or {email}; deep_research: {question}' },
         max_price_usd: { type: 'number' },
       },
@@ -28,7 +28,7 @@ const TOOLS = [
       type: 'object',
       properties: {
         quote_id: { type: 'string' },
-        outcome_type: { type: 'string', enum: ['web_research', 'company_brief', 'contact_enrichment', 'deep_research'] },
+        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot"] },
         input: { type: 'object' },
         max_price_usd: { type: 'number' },
       },
