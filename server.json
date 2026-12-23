@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.21104988d/outcome-router",
-  "description": "Buy verified outcomes and Outcome Bundles (skill + outcomes, one success-only price). Charged only on success; USDC 10% off.",
-  "version": "0.4.0",
+  "description": "Buy verified outcomes and skill+outcome bundles. Success-only pricing; USDC 10% off.",
+  "version": "0.5.0",
   "repository": {
     "url": "https://github.com/21104988d/outcome-router-client",
     "source": "github"
@@ -11,7 +11,7 @@
     {
       "registryType": "npm",
       "identifier": "outcome-router-mcp",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "transport": {
         "type": "stdio"
       },

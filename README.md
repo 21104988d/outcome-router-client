@@ -70,5 +70,8 @@ data are private; supplier keys never leave the server.
 MCP tools `list_bundles`, `quote_bundle`, `buy_bundle`: a skill plus outcome
 components sold as one verified outcome at one success-only price
 (`company-due-diligence` US$0.12, `sales-lead-pack` US$0.14,
-`token-risk-check` US$0.06). Partial failure is free; the receipt lists
+`token-risk-check` US$0.06, `competitor-teardown` US$0.16,
+`executive-profile` US$0.19, `market-scan` US$0.09,
+`website-audit` US$0.12, `token-launch-scan` US$0.06,
+`deep-due-diligence` US$0.58). Partial failure is free; the receipt lists
 every component used. Requires a hosted API version with bundle support.
