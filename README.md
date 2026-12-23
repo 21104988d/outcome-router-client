@@ -1,5 +1,8 @@
 # OutcomeRouter MCP client
 
+[![21104988d/outcome-router-client MCP server](https://glama.ai/mcp/servers/@21104988d/outcome-router-client/badges/score.svg)](https://glama.ai/mcp/servers/@21104988d/outcome-router-client)
+
+
 One endpoint for AI agents to buy a **verified successful outcome** — not raw API calls.
 The agent states the outcome and budget; OutcomeRouter routes to the best supplier,
 falls back on failure, verifies the result, and charges **only on success**.
