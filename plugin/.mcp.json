@@ -1,0 +1,1 @@
+{"mcpServers":{"outcome-router":{"args":["-y","outcome-router-mcp"],"command":"npx","env":{"OUTCOME_ROUTER_API_KEY":"${OUTCOME_ROUTER_API_KEY}"}}}}

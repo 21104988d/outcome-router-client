@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/1.0.0/mcp.schema.json","mcpServers":{"outcome-router":{"args":["-y","outcome-router-mcp"],"command":"npx","type":"stdio"}}}
