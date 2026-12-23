@@ -30,6 +30,7 @@ Agent discovery: [`/llms.txt`](https://outcome-router-production.up.railway.app/
 | `new_tokens` | 0.02 | `{}` |
 | `social_profile` | 0.02 | `{handle}` |
 | `wallet_snapshot` | 0.01 | `{address, chain}` |
+| `domain_trust` | 0.04 | `{domain}` |
 
 ## Install (MCP)
 
@@ -73,5 +74,6 @@ components sold as one verified outcome at one success-only price
 `token-risk-check` US$0.06, `competitor-teardown` US$0.16,
 `executive-profile` US$0.19, `market-scan` US$0.09,
 `website-audit` US$0.12, `token-launch-scan` US$0.06,
-`deep-due-diligence` US$0.58). Partial failure is free; the receipt lists
+`deep-due-diligence` US$0.58,
+`vendor-risk-check` US$0.16, `phishing-domain-check` US$0.10). Partial failure is free; the receipt lists
 every component used. Requires a hosted API version with bundle support.

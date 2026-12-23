@@ -1,6 +1,6 @@
 # OutcomeRouter Outcome Bundles
 
-This plugin gives an AI agent nine ready-made Outcome Bundles. Each bundle
+This plugin gives an AI agent eleven ready-made Outcome Bundles. Each bundle
 pairs a written method (a skill) with verified outcome components, sold at one
 total price and charged only when every component verifies. If any component
 fails, nothing is charged. Every purchase returns a receipt listing each
@@ -19,6 +19,8 @@ component used, so the account owner can audit exactly what was bought.
 | website-audit | 0.12 | Site structure, extracted page content and external context |
 | token-launch-scan | 0.06 | Token snapshot plus trending and newly launched tokens context |
 | deep-due-diligence | 0.58 | Multi-source deep research report plus company brief |
+| vendor-risk-check | 0.16 | Domain trust evidence, company brief and adverse-signal research |
+| phishing-domain-check | 0.10 | Domain trust evidence, sender email verification and legitimate-domain research |
 
 Quoting is free. The agent calls `quote_bundle` to see the total price first,
 then `buy_bundle` to purchase within the owner's budget. The owner sets the

@@ -14,7 +14,7 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot"] },
+        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot", "domain_trust"] },
         input: { type: 'object', description: 'web_research: {question}; company_brief: {company}; contact_enrichment: {name, company, domain} or {email}; deep_research: {question}' },
         max_price_usd: { type: 'number' },
       },
@@ -28,7 +28,7 @@ const TOOLS = [
       type: 'object',
       properties: {
         quote_id: { type: 'string' },
-        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot"] },
+        outcome_type: { type: 'string', enum: ["web_research", "deep_research", "company_brief", "contact_enrichment", "domain_contacts", "email_verify", "page_extract", "site_map", "news_brief", "headlines", "token_snapshot", "trending_tokens", "new_tokens", "social_profile", "wallet_snapshot", "domain_trust"] },
         input: { type: 'object' },
         max_price_usd: { type: 'number' },
       },
@@ -45,7 +45,7 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check'] },
+        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check', 'competitor-teardown', 'executive-profile', 'market-scan', 'website-audit', 'token-launch-scan', 'deep-due-diligence', 'vendor-risk-check', 'phishing-domain-check'] },
         input: { type: 'object', description: 'company-due-diligence: {company, question?}; sales-lead-pack: {domain, email, handle}; token-risk-check: {token, address, topic?, chain?}' },
         max_price_usd: { type: 'number' },
       },
@@ -59,7 +59,7 @@ const TOOLS = [
       type: 'object',
       properties: {
         quote_id: { type: 'string' },
-        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check'] },
+        bundle_id: { type: 'string', enum: ['company-due-diligence', 'sales-lead-pack', 'token-risk-check', 'competitor-teardown', 'executive-profile', 'market-scan', 'website-audit', 'token-launch-scan', 'deep-due-diligence', 'vendor-risk-check', 'phishing-domain-check'] },
         input: { type: 'object' },
         max_price_usd: { type: 'number' },
       },
