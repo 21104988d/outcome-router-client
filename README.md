@@ -31,7 +31,7 @@ Agent discovery: [`/llms.txt`](https://outcome-router-production.up.railway.app/
 | `social_profile` | 0.02 | `{handle}` |
 | `wallet_snapshot` | 0.01 | `{address, chain}` |
 | `domain_trust` | 0.04 | `{domain}` |
-| `document_ocr` | 0.08 | `{file_url|file_base64, language?}` (≤1MB, ≤3 pages) |
+| `document_ocr` | 0.05 | `{file_url|file_base64, language?}` (≤1MB, ≤3 pages, self-hosted Tesseract printed text eng/chi_tra/chi_sim) |
 | `fx_convert` | 0.01 | `{from, to, amount?, date?}` |
 | `geocode_places` | 0.02 | `{query}` or `{lat, lon}` (Geoapify + OpenStreetMap attribution) |
 | `report_pdf` | 0.06 | `{title, sections:[{heading?, body}]}` → PDF base64 |
