@@ -31,8 +31,9 @@ monthly budget, per-call cap and allowed outcome types in advance.
 Add this marketplace in your agent client, enable the outcome-router plugin,
 then set the `OUTCOME_ROUTER_API_KEY` environment variable to the account key
 issued by OutcomeRouter. The key stays in your own environment; it is never
-stored in this plugin package. Prepaid credit is bought by the account owner
-by card; the plugin itself never asks for card details.
+stored in this plugin package. There are no prepaid credits: the owner pays
+per use via USDC x402 or postpaid card billing, or uses free trial calls;
+the plugin itself never asks for card details.
 
 ## Data and limits
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.21104988d/outcome-router",
-  "description": "Buy verified outcomes and skill+outcome bundles. Success-only pricing; USDC 10% off.",
+  "description": "Buy verified outcomes and skill+outcome bundles. Pay per use, success-only; USDC x402 10% off, postpaid card, free trial. No prepaid credits.",
   "version": "0.6.0",
   "repository": {
     "url": "https://github.com/21104988d/outcome-router-client",
@@ -18,7 +18,7 @@
       "environmentVariables": [
         {
           "name": "OUTCOME_ROUTER_API_KEY",
-          "description": "OutcomeRouter API key (free sandbox: POST /v1/sandbox/accounts)",
+          "description": "OutcomeRouter API key (free trial: POST /v1/trial/accounts)",
           "isRequired": true,
           "isSecret": true
         }

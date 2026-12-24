@@ -51,15 +51,18 @@ Agent discovery: [`/llms.txt`](https://outcome-router-production.up.railway.app/
 }
 ```
 
-Tools: `quote_outcome` (free), `buy_outcome` (charged only on verified success),
-`get_balance`, `get_receipt`.
+Tools: `quote_outcome` (free), `buy_outcome` (pay per use, charged only on
+verified success), `list_bundles`, `quote_bundle`, `buy_bundle`, `get_usage`,
+`get_receipt`. No prepaid credits or balances: free trial calls, USDC x402,
+or postpaid card billing.
 
 ## REST
 
 See [`examples/rest.mjs`](examples/rest.mjs). Endpoints: `POST /v1/quote`,
-`POST /v1/buy`, `GET /v1/balance`, `GET /v1/receipts/:id`,
-`GET /v1/receipts/:id/verify` (public), `POST /v1/credits/checkout`
-(prepaid credits US$10/25/100 by card).
+`POST /v1/buy`, `GET /v1/usage`, `GET /v1/receipts/:id`,
+`GET /v1/receipts/:id/verify` (public), `POST /v1/x402/buy` (USDC pay-per-use,
+10% off, no account), `POST /v1/billing/setup` (save card for postpaid
+threshold-billed usage, US$10 cap), `POST /v1/trial/accounts` (10 free calls/day).
 
 ## Owner guardrails
 

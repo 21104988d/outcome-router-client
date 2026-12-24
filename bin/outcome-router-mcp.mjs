@@ -23,7 +23,7 @@ const TOOLS = [
   },
   {
     name: 'buy_outcome',
-    description: 'Buy a verified outcome. Pass quote_id from quote_outcome, or outcome_type+input directly. Charged only on verified success; failures are free.',
+    description: 'Buy a verified outcome, pay per use (free trial calls, USDC x402, or postpaid card billing; no prepaid credits). Pass quote_id from quote_outcome, or outcome_type+input directly. Charged only on verified success; failures are free.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -65,7 +65,7 @@ const TOOLS = [
       },
     },
   },
-  { name: 'get_balance', description: 'Check credit balance, monthly spend and owner guardrails.', inputSchema: { type: 'object', properties: {} } },
+  { name: 'get_usage', description: 'Check billing rail, monthly spend, free-trial calls remaining and owner guardrails. No prepaid balance exists; pay per use.', inputSchema: { type: 'object', properties: {} } },
   {
     name: 'get_receipt',
     description: 'Fetch a receipt by ID to verify charge, supplier and verification result.',
@@ -91,7 +91,7 @@ export async function callTool(name, args = {}) {
   if (name === 'list_bundles') return api('/v1/bundles');
   if (name === 'quote_bundle') return api('/v1/bundles/quote', { method: 'POST', body: args });
   if (name === 'buy_bundle') return api('/v1/bundles/buy', { method: 'POST', body: args });
-  if (name === 'get_balance') return api('/v1/balance');
+  if (name === 'get_usage') return api('/v1/usage');
   if (name === 'get_receipt') return api(`/v1/receipts/${args.receipt_id}`);
   throw new Error(`unknown_tool: ${name}`);
 }

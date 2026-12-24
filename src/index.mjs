@@ -36,7 +36,10 @@ export class OutcomeRouter {
     return data;
   }
 
-  getBalance() { return this.#get('/v1/balance'); }
+  getUsage() { return this.#get('/v1/usage'); }
+  listBundles() { return this.#get('/v1/bundles'); }
+  quoteBundle(request) { return this.#post('/v1/bundles/quote', request); }
+  buyBundle(request) { return this.#post('/v1/bundles/buy', request); }
   listReceipts() { return this.#get('/v1/receipts'); }
   getReceipt(receiptId) { return this.#get(`/v1/receipts/${receiptId}`); }
 }
