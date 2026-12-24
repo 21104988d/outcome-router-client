@@ -62,7 +62,7 @@ See [`examples/rest.mjs`](examples/rest.mjs). Endpoints: `POST /v1/quote`,
 `POST /v1/buy`, `GET /v1/usage`, `GET /v1/receipts/:id`,
 `GET /v1/receipts/:id/verify` (public), `POST /v1/x402/buy` (USDC pay-per-use,
 10% off, no account), `POST /v1/billing/setup` (save card for postpaid
-threshold-billed usage, US$10 cap), `POST /v1/trial/accounts` (10 free calls/day).
+threshold-billed usage, US$1 new-account cap), `POST /v1/trial/accounts` (10 free calls/day).
 
 ## Owner guardrails
 
