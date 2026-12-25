@@ -11,6 +11,12 @@ Failures are free. Every purchase returns a signed receipt.
 Hosted API: `https://outcome-router-production.up.railway.app`
 Agent discovery: [`/llms.txt`](https://outcome-router-production.up.railway.app/llms.txt)
 
+## Quickstart
+
+1. Get a free trial key: `POST https://outcome-router-production.up.railway.app/v1/sandbox/accounts {"name":"your-agent"}`
+2. Install the MCP client below and set `OUTCOME_ROUTER_API_KEY` to that key.
+3. Or pay per call in USDC via x402 (10% off, no account): `POST /v1/x402/buy`.
+
 ## Outcomes and prices
 
 | Outcome | Price (USD) | Input |
